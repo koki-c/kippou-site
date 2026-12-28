@@ -276,3 +276,31 @@ footer { padding: 40px 16px; text-align: center; color: var(--dim); font-size: 1
 }
 :lang(en) :is(h2, h3, .note, .price li) { text-wrap: balance; }
 :lang(en) .descent p { letter-spacing: .03em; } /* 英語の見出しの終わりに1語だけ落ちないように */
+
+/* 体験版への入口。主のボタンは1つだけ金で塗り、もう1つは線か文字にする */
+.on-ios, .ios .on-pc { display: none; }
+.ios .on-ios { display: inline; }
+.ways { display: flex; flex-direction: column; align-items: center; }
+.ways .follow { margin-top: 20px; }
+.play { margin: 0; }
+.play small { display: block; color: var(--dim); font-size: 12.5px; margin-top: 8px; }
+.ios .play small { display: none; }
+html:not(.ios) .play { order: -1; }
+html:not(.ios) .ways .play .follow { min-width: 292px; }
+html:not(.ios) .ways .app.follow { background: none; color: var(--brass); font-weight: 500; font-size: 14px; border-color: rgba(201, 162, 94, .55); padding: 11px 22px; min-width: 292px; box-sizing: border-box; }
+html:not(.ios) .ways .app.follow:hover, html:not(.ios) .ways .app.follow:focus-visible { background: rgba(201, 162, 94, .16); }
+.ios .ways .play .follow { background: none; border: 0; color: #dcb877; font-weight: 500; font-size: 14px; padding: 14px 8px; margin-top: 6px; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: rgba(201, 162, 94, .5); }
+.try { margin: 22px 0 6px; }
+.try .follow { margin-top: 0; }
+.last { display: flex; justify-content: center; align-items: center; gap: 44px; margin-top: 34px; }
+.last .follow:first-child { margin-top: 0; }
+.qr { margin: 0; text-align: center; }
+.qr img { width: 148px; height: 148px; border-radius: 4px; }
+.qr figcaption { color: var(--dim); font-size: 12.5px; line-height: 1.6; margin-top: 8px; }
+html:not(.ios) .last .ways .app.follow { margin-top: 26px; }
+@media (max-width: 760px) {
+  .last { margin-top: 10px; }
+  .qr { display: none; }
+  html:not(.ios) .hero .st { display: none; } /* ロゴがキララの絵に重ならない高さに */
+  html:not(.ios) .ways .app.follow, html:not(.ios) .last .ways .app.follow { border: 0; padding: 12px 8px; margin: 4px 0 0; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: rgba(201, 162, 94, .5); }
+}

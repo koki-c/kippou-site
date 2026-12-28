@@ -26,7 +26,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
+<!-- iPhone・iPad ではアプリを、ほかではブラウザの体験版を主のボタンにする(iPad は Mac と名乗るので指の数で見分ける) -->
+<script>if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) document.documentElement.classList.add("ios")</script>
 </head>
 <body>
 
@@ -36,8 +38,11 @@
     <img class="logo" src="img/logo.png" alt="狐と地底の宝石 Fox and the Buried Gems" width="900" height="184">
     <p class="lead">地の底で、自分だけの宝石を<br>掘り当てて飾る。</p>
     <p class="promise">広告なし・ガチャなし・買い切り</p>
-    <p class="note">iPhone向けゲーム・最初の2つの洞窟は無料<br>App Store で配信中</p>
-    <a class="follow" href="https://apps.apple.com/jp/app/id6823440979">App Store でダウンロード</a>
+    <p class="note">iPhone向けゲーム・最初の2つの洞窟は無料<span class="st"><br>App Store で配信中</span></p>
+    <div class="ways">
+      <a class="follow app" href="https://apps.apple.com/jp/app/id6823440979?pt=128400791&amp;ct=lp_top&amp;mt=8"><span class="on-ios">App Store でダウンロード</span><span class="on-pc">iPhone・iPad 版は App Store で</span></a>
+      <p class="play"><a class="follow" href="https://play.kippou-game.com/"><span class="on-ios">ダウンロードの前に、ブラウザで遊んでみる</span><span class="on-pc">ブラウザで遊んでみる</span></a><small class="on-pc">無料の体験版です。登録はいりません</small></p>
+    </div>
   </div>
   <a class="more-cue" href="#dig" aria-label="続きを見る"></a>
 </header>
@@ -52,6 +57,7 @@
       <p class="ph"><span>洞窟に</span><span>生えた結晶を、</span><span>指で叩いて</span><span>掘ります。</span><span>出てくるのは、</span><span>たいてい</span><span>かけらです。</span><span>その中に</span><span>まれに、</span><span>形のそろった</span><span>宝石や、</span><span>中に別の石を</span><span>抱えた一個が</span><span>混ざります。</span></p>
       <p class="ph"><span>結晶は</span><span>柱だけでは</span><span>ありません。</span><span>岩の裂け目の</span><span>奥にも、</span><span>泥の詰まった</span><span>空洞にも、</span><span>天井から垂れる</span><span>房にも</span><span>生えています。</span></p>
       <p class="ph dim"><span>操作は、</span><span>叩く・</span><span>なぞって拾う・</span><span>回して眺める、</span><span>だけ。</span><span>鉱物の知識は</span><span>いりません。</span></p>
+      <p class="try"><a class="follow" href="https://play.kippou-game.com/">この洞窟を、ブラウザで掘ってみる</a></p>
       <div class="say"><img src="img/kirara_cheer.png" data-body="img/kirara_cheer_body.png" data-tail="146.4 142.9 101.6 1.22 229" alt="" width="200" height="206" loading="lazy"><p class="bubble"><small>光っていた所から、いい石が出た時</small>ほらね、光ってた所。<br>アタシの目に狂いなし、でしょ。</p></div>
     </div>
   </div>
@@ -177,11 +183,16 @@
   </div>
   <h2>App Store で配信中</h2>
   <p class="sub">アプリは無料で、最初の2つの洞窟をそのまま遊べます。</p>
-  <a class="follow" href="https://apps.apple.com/jp/app/id6823440979">App Store でダウンロード</a>
+  <div class="last">
+    <figure class="on-pc qr"><img src="img/qr_appstore.svg" alt="App Store を開くQRコード" width="148" height="148"><figcaption>iPhone のカメラで<br>読み取れます</figcaption></figure>
+    <div class="ways">
+      <a class="follow app" href="https://apps.apple.com/jp/app/id6823440979?pt=128400791&amp;ct=lp_end&amp;mt=8"><span class="on-ios">App Store でダウンロード</span><span class="on-pc">iPhone・iPad 版は App Store で</span></a>
+      <p class="play"><a class="follow" href="https://play.kippou-game.com/"><span class="on-ios">ダウンロードの前に、ブラウザで遊んでみる</span><span class="on-pc">ブラウザで遊んでみる</span></a><small class="on-pc">無料の体験版です。登録はいりません</small></p>
+    </div>
+  </div>
 </section>
 
 <footer>
-  <p>画面は開発中のものです</p>
   <p><a href="privacy.html" style="color:inherit">プライバシーポリシー</a></p>
   <p><a href="tokushoho.html" style="color:inherit">特定商取引法に基づく表記</a></p>
   <p><a href="support.html" style="color:inherit">サポート・お問い合わせ</a></p>
