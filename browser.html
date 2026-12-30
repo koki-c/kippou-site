@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝石を掘る iPhone ゲームをブラウザで試す｜狐と地底の宝石 無料体験版</title>
+<meta name="description" content="iPhone ゲーム『狐と地底の宝石』を、ダウンロードの前にブラウザで試せる無料の体験版です。洞窟の結晶を叩いて宝石を掘り、いちばん好きな1つを選んで飾ります。登録はいりません。パソコンでもスマホでも遊べます。">
+<meta property="og:title" content="狐と地底の宝石 無料体験版">
+<meta property="og:description" content="iPhone ゲーム『狐と地底の宝石』を、ダウンロードの前にブラウザで試せます。無料で、登録はいりません。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kippou-game.com/browser.html">
+<meta property="og:image" content="https://kippou-game.com/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kokidev_jp">
+<link rel="canonical" href="https://kippou-game.com/browser.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoGame",
+ "name": "狐と地底の宝石 体験版", "url": "https://kippou-game.com/browser.html",
+ "image": "https://kippou-game.com/img/ogp.jpg",
+ "description": "iPhone ゲーム『狐と地底の宝石』を、ブラウザで試せる無料の体験版。",
+ "gamePlatform": "Web browser", "inLanguage": "ja", "isAccessibleForFree": true,
+ "author": {"@type": "Person", "name": "kokidev", "url": "https://x.com/kokidev_jp"}}
+</script>
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+<!-- 検索で宝石を掘るゲームを探す人の入口(12-31)。主役は iPhone のアプリで、ここはその体験版。「ブラウザゲーム」と書くと別の商品の宣伝に見える(12-31 ユーザー)。
+     体験版の本体 play.kippou-game.com は検索に出さず、ここへ着いてもらう。
+     動画と絵は体験版の画面(crystal/tools/promo/make_x_webdemo.py の x_webdemo.mp4 から切り出し) -->
+<style>
+  .top { min-height: 100svh; display: grid; align-content: center; padding: 48px 16px; }
+  .top-in { display: grid; grid-template-columns: minmax(0, 420px) auto; justify-content: center; align-items: center; gap: 72px; }
+  .top .logo { width: min(380px, 100%); margin-bottom: 30px; }
+  .top h1 { font-size: clamp(22px, 2.6vw, 28px); font-weight: 800; line-height: 1.6; }
+  .top .lead { margin: 18px 0 14px; }
+  .top video { display: block; width: auto; height: min(82svh, 760px); aspect-ratio: 9 / 16; border: 1px solid rgba(201,162,94,.45); border-radius: 22px; background: #000; }
+  .go { background: var(--brass); color: var(--bg); font-weight: 800; }
+  .go:hover, .go:focus-visible { background: #dcb877; }
+  .step img, .step:first-child img, .step:last-child img { object-position: 50% 50%; }
+  .cta .step { text-align: left; }
+  .last-note { margin: 48px 0 0; }
+  .stones { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px 16px; margin: 40px auto; max-width: 900px; }
+  .stones figure { margin: 0; width: 150px; text-align: center; }
+  .stones img { width: 100%; border-radius: 10px; }
+  .stones figcaption { margin-top: 8px; font-size: 14px; }
+  .text { max-width: 560px; margin: 0 auto; }
+  .qa dt { font-weight: 800; margin-top: 28px; }
+  .qa dd { margin: 4px 0 0; color: var(--dim); }
+  .more { margin-top: 12px; font-size: 14px; }
+  .more a { color: #dcb877; }
+  @media (max-width: 760px) {
+    .top { min-height: 0; padding: 40px 16px 56px; text-align: center; }
+    .top-in { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .top .logo { width: 76%; margin: 0 auto 22px; }
+    .top video { height: auto; width: min(300px, 78vw); margin: 0 auto; }
+    .stones { gap: 20px 8px; }
+    .stones figure { width: 112px; }
+    .stones figcaption { font-size: 12.5px; line-height: 1.6; letter-spacing: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div>
+      <img class="logo" src="img/logo.png" alt="狐と地底の宝石 Fox and the Buried Gems" width="900" height="184">
+      <h1 class="ph"><span>宝石を掘る</span> <span>iPhone ゲームを、</span><span>ブラウザで試す</span></h1>
+      <p class="lead ph"><span>洞窟の結晶を叩いて、</span><span>宝石を掘る。</span><br><span>いちばん好きな1つを選んで、</span><span>棚に飾る。</span></p>
+      <a class="follow go" href="https://play.kippou-game.com/">無料の体験版で遊ぶ</a>
+      <p class="note ph"><span>登録はいりません。</span><span>パソコンでもスマホでも遊べます。</span></p>
+      <p class="more"><a href="https://apps.apple.com/jp/app/id6823440979?pt=128400791&amp;ct=lp_browser&amp;mt=8">iPhone・iPad 版も、無料ではじめられます</a></p>
+    </div>
+    <video poster="img/browser_poster.jpg" autoplay muted loop playsinline width="720" height="1280"
+           aria-label="体験版の画面。結晶を叩くと青いフローライトが出て、5つの宝石から1つを選び、棚に飾って手に取って回す"><source src="img/browser.mp4" type="video/mp4"></video>
+  </div>
+</header>
+
+<section class="how">
+  <h2>体験版の遊び方</h2>
+  <p class="sub ph"><span>5つ掘るのに、</span><span>かかるのは</span><span>数分です。</span></p>
+  <div class="steps">
+    <div class="step"><img src="img/browser_dig.jpg" alt="洞窟の結晶が白く光り、フローライトの群晶が飛び出す" width="660" height="825" loading="lazy"><h3>結晶を叩く</h3><p class="ph"><span>指でタップ、</span><span>パソコンなら</span><span>クリックで叩きます。</span><span>落ちたかけらは、</span><span>なぞると拾えます。</span></p></div>
+    <div class="step"><img src="img/browser_pick.jpg" alt="掘った5つの宝石が並び、狐のキララが「アタシのいちばんも、それ！」と喜ぶ" width="660" height="825" loading="lazy"><h3>いちばんを選ぶ</h3><p class="ph"><span>出てくる5つは、</span><span>遊ぶ人ごとに違います。</span><span>相棒の狐にも、</span><span>好みがあるようです。</span></p></div>
+    <div class="step"><img src="img/browser_look.jpg" alt="青いフローライトを手に取って回して眺める" width="660" height="825" loading="lazy"><h3>飾って、眺める</h3><p class="ph"><span>手に取って</span><span>回せます。</span><span>好きな向きで</span><span>写真に撮って、</span><span>保存や共有もできます。</span></p></div>
+  </div>
+</section>
+
+<section>
+  <h2>体験版で出てくる宝石</h2>
+  <p class="sub ph"><span>どれも実在する石です。</span><span>カットする前の、</span><span>掘ったままの姿で出てきます。</span></p>
+  <div class="stones">
+    <figure><img src="img/browser_gem1.jpg" alt="青い立方体が集まったフローライト" width="280" height="280" loading="lazy"><figcaption>フローライトの<br>群晶</figcaption></figure>
+    <figure><img src="img/browser_gem2.jpg" alt="白い石英から金がのぞく" width="280" height="280" loading="lazy"><figcaption>金を含む石英</figcaption></figure>
+    <figure><img src="img/browser_gem3.jpg" alt="先のとがった水晶" width="280" height="280" loading="lazy"><figcaption>水晶の単結晶</figcaption></figure>
+    <figure><img src="img/browser_gem4.jpg" alt="白い岩にのった濃い青の玉" width="280" height="280" loading="lazy"><figcaption>アズライトの玉</figcaption></figure>
+    <figure><img src="img/browser_gem5.jpg" alt="桃色の花のようなロードクロサイト" width="280" height="280" loading="lazy"><figcaption>花の形の<br>ロードクロサイト</figcaption></figure>
+  </div>
+  <p class="ph" style="text-align:center"><span>ほかに、</span><span>水を閉じ込めた水晶や、</span><span>緑の孔雀石が混ざった</span><span>アズライトなども出ます。</span><br><span>ごくまれに、</span><span>めったに見られない</span><span>結晶も出ます。</span></p>
+</section>
+
+<section class="cta">
+  <h2>アプリ版では、もっと深くまで</h2>
+  <p class="sub ph"><span>体験版で掘れるのは、</span><span>最初の洞窟だけです。</span><span>続きは iPhone・iPad で</span><span>遊べます。</span></p>
+  <div class="steps">
+    <div class="step"><img src="img/C_collection_12.jpg" style="object-fit: contain; background: #000" alt="色とりどりの標本12種" width="660" height="880" loading="lazy"><h3>7つの洞窟</h3><p class="ph"><span>深く降りるほど、</span><span>出てくる宝石が変わります。</span><span>細かく分けると</span><span>80種類を超えます。</span></p></div>
+    <div class="step"><img src="img/room_rose.jpg" alt="ばらの蔓と籐の椅子の温室に、掘った宝石を飾る" width="900" height="1125" loading="lazy"><h3>自分の宝石の部屋</h3><p class="ph"><span>掘った宝石を</span><span>ガラスケースに並べ、</span><span>部屋の内装も選べます。</span></p></div>
+    <div class="step"><img src="img/room_nap.jpg" alt="部屋のガラスケースの上で、狐のキララがうたた寝する" width="660" height="660" loading="lazy"><h3>狐のキララ</h3><p class="ph"><span>石に目がなく、</span><span>口が減らない相棒です。</span><span>出会いの場面は、</span><span>アプリ版で見られます。</span></p></div>
+  </div>
+  <p class="sub last-note ph"><span>最初の2つの洞窟は、</span><span>ずっと無料で遊べます。</span><span>その先は買い切りで、</span><span>広告もガチャもありません。</span></p>
+  <a class="follow" href="https://apps.apple.com/jp/app/id6823440979?pt=128400791&amp;ct=lp_browser&amp;mt=8">App Store で無料ではじめる</a>
+  <p class="more"><a href="./">ゲームの紹介をもっと見る</a></p>
+</section>
+
+<section>
+  <h2>よくある質問</h2>
+  <dl class="qa text">
+    <dt>どの端末で遊べますか</dt>
+    <dd class="ph"><span>iPhone と Android のスマホ、</span><span>パソコンのブラウザで</span><span>遊べます。</span><span>はじめに25MBほど</span><span>読み込みます。</span></dd>
+    <dt>途中でお金がかかりませんか</dt>
+    <dd class="ph"><span>かかりません。</span><span>5つ掘ったあとも、</span><span>続けて何度でも</span><span>掘れます。</span></dd>
+    <dt>途中でやめても、続きから遊べますか</dt>
+    <dd class="ph"><span>同じブラウザで開けば、</span><span>続きから遊べます。</span><span>ブラウザの設定で</span><span>体験版のデータを消すと、</span><span>掘った宝石も消えます。</span></dd>
+    <dt>iPhone で音が出ません</dt>
+    <dd>消音モードを切ると、音が出ます。</dd>
+  </dl>
+</section>
+
+<footer>
+  <p><a href="./" style="color:inherit">狐と地底の宝石</a></p>
+  <p><a href="privacy.html" style="color:inherit">プライバシーポリシー</a></p>
+  <p><a href="support.html" style="color:inherit">サポート・お問い合わせ</a></p>
+  <p>© 2026 kokidev</p>
+</footer>
+<script>
+  // 動きを減らす設定の人と、自動再生が止められた時は再生ボタンを出す
+  const v = document.querySelector("video");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; }
+  else v.play().catch(() => { v.controls = true; });
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3f9ca7748e2f4d2484190c43a37cf5f4"}'></script>
+</body>
+</html>
